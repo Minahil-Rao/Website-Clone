@@ -1,0 +1,153 @@
+.box {
+  padding: 40px 50px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  gap: 40px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 460px;
+  max-height: 470px;
+}
+
+.box1 {
+  height: 640px;
+  width: 570px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 14px;
+  transition: background-image 0.5s ease-in-out;
+  overflow: hidden;
+}
+
+.box1.small {
+  height: 350px;
+  width: 485px;
+}
+
+.arrow {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  width: 570px;
+}
+
+.arrow.small {
+  width: 488px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: center;
+}
+
+.box-text {
+
+  margin-top: 15px;
+  text-align: left;
+  font-weight: 400;
+  color: #10142a;
+  line-height: 1.5;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.circle {
+  margin-top: 17px;
+  height: 40px;
+  width: 60px;
+  border: 1.3px solid orange;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.arrow-icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  stroke: orange;
+  transition: stroke 0.3s ease;
+}
+
+.circle:hover {
+  background-color: orange;
+}
+
+.circle:hover .arrow-icon {
+  stroke: white;
+}
+
+@media screen and (max-width: 1024px) {
+  .box {
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+  }
+
+  .arrow,
+  .arrow.small {
+    width: 100%;
+    max-width: 500px;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .box1,
+  .box1.small {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .box-text {
+    font-size: 16px;
+    text-align: center;
+    margin-top: 12px;
+  }
+}
+
+@media screen and (max-width: 1165px) {
+  .box {
+    padding: 20px 0px;
+    gap: 10px;
+  }
+
+  .box1,
+  .box1.small {
+    width: 120%;
+    max-width: 120%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .arrow,
+  .arrow.small {
+    width: 110%;
+    flex-direction: row;
+    justify-content: space-between;
+   
+  }
+
+  .box-text {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  .circle {
+    height: 35px;
+    width: 50px;
+    margin-top: 12px;
+  }
+
+  .arrow-icon {
+    width: 1.2rem;
+    height: 1.2rem;
+  }
+}
+

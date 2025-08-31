@@ -1,0 +1,110 @@
+.card-container {
+  padding-top: 70px; 
+  padding-bottom: 140px;
+}
+
+.cd-box-blog {
+  color: rgb(32, 29, 29);
+  margin: 0px 100px;
+  line-height: 1.4;
+  padding: 0px 20px;
+  border: 0px solid rgb(205, 201, 201);
+  box-shadow: 1px 8px 6px 1px rgba(134, 129, 129, 0.1);
+  border-radius: 2px;
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.cd-box-blog h2 {
+  font-size: 47px;
+  line-height: 1;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.img {
+  margin-top: 0px;
+  margin-bottom: 10px;
+  height: 40%;
+  width: 100%;
+}
+
+.cd-heading{
+  text-align: left;
+  font-size: 30px;
+  font-weight: 600;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.cd-para{
+  text-align: left;
+  font-size: 30px;
+  font-weight: 400;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.cd-p1 {
+  font-size: 17.5px;
+  margin-bottom: 15px;
+  color: rgb(67, 65, 65);
+}
+
+.cd-p2 {
+  font-size: 18px;
+  text-align: left;
+  line-height: 1.4;
+  color: rgb(86, 84, 84)
+}
+
+.cd-d2 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  text-align: left;
+  line-height: 1.7;
+  color: rgb(86, 84, 84)
+}
+
+.cd-p3 {
+  text-align: left;
+  font-size: 18px;
+  color: rgb(86, 84, 84);
+}
+
+.cd-p3 ul{
+  line-height: 1.7;
+  margin-left: 30px;
+}
+
+.cd-p3 li{
+  margin-bottom: 10px;
+}
+
+.cd-p4 {
+  color: rgb(158, 155, 155);
+  font-size: 14px;
+  padding-bottom: 60px;
+}
+
+#bold{
+  color: black;
+  font-weight: 500;
+}
+
+.whitebox{
+  justify-self: center;
+  align-content: center;
+  text-align: center;
+  margin-top: 50px;
+  height: 110px;
+  width: 60%;
+  border: 0.02px solid rgb(251, 247, 247);
+  box-shadow: 1px 9px 6px 1px rgba(134, 129, 129, 0.1);
+}
+
+.whitebox p{
+  color: rgb(120, 112, 112);
+  padding: 0px 70px;
+  font-size: 16px;
+}

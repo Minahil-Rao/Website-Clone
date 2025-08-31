@@ -1,0 +1,389 @@
+.about-container {
+  padding-top: 50px;
+}
+
+.about1 {
+  padding-bottom: 50px;
+
+}
+
+.heading {
+  
+  padding: 60px 0px 70px 80px;
+  background-color: rgba(243, 244, 245, 1);
+}
+
+.heading h1 {
+  margin: 0 auto;
+  max-width: 1300px;
+  color: #1e304b;
+  font-size: 36px;
+  font-weight: 900;
+}
+.main-about{
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.about2 {
+  padding: 0 50px;
+}
+
+.getintouch {
+    background: linear-gradient(to bottom left, rgb(255, 196, 0) 6%, #f48907 94%);
+  height: 245px;
+  width: 100%;
+  max-width: 100%;
+  border-radius: 20px;
+  margin: 30px auto;
+  padding: 40px 35px;
+  color: white;
+  position: relative;
+  line-height: 1.4;
+}
+
+.getintouch h1 {
+  margin-bottom: 10px;
+  font-size: 36px;
+}
+
+.btn {
+  height: 46px;
+  width: 115px;
+  border-radius: 10px;
+  background-color: white;
+  font-size: 17px;
+  font-weight: 500;
+  color: #e99803;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  bottom: 30px;
+  right: 35px;
+}
+
+.btn:hover {
+  cursor: pointer;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+.info {
+  padding-top: 40px;
+}
+
+.quote {
+  position: absolute;
+  top: -40px;
+  right: 40px;
+  height: 90px;
+  width: 90px;
+  background-color: rgb(236, 144, 4);
+  border-radius: 50%;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+
+.quote-svg {
+  margin: 0 auto;
+  width: 48px;
+  height: auto;
+}
+
+.info h1 {
+  font-size: 37px;
+}
+
+.block {
+  position: relative;
+  margin: 50px 0px;
+  font-size: 18px;
+  height: 200px;
+  width: 100%;
+  border-radius: 20px;
+  border: 1px solid lightgray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 40px;
+  text-align: left;
+}
+
+.color {
+  color: orange;
+}
+
+.values-wrapper {
+  padding: 60px;
+  background-color: white;
+}
+
+.values-title {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 50px;
+  color: #1e304b;
+}
+
+.orange {
+  color: rgb(235, 154, 4);
+}
+
+.values-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px 20px;
+  margin-top: 40px;
+}
+
+.value-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.top-line {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.out {
+  height: 45px;
+  width: 45px;
+  border: 1px solid rgb(235, 154, 4);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circled {
+  height: 36px;
+  width: 36px;
+  border: 4px solid rgb(235, 154, 4);
+  border-radius: 50%;
+  color: rgb(235, 154, 4);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  margin: auto;
+}
+
+.top-line h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0c1a39;
+}
+
+.value-box p {
+  font-size: 18px;
+  color: #333;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.team-title{
+    margin-top: 80px;
+    font-size: 37px;
+    text-align: center;
+    margin-bottom: 34px;
+}
+
+.team-container {
+  padding: 90px 0px 150px 0px;
+  text-align: center;
+}
+
+.team-heading {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+.team-member {
+  padding: 10px;
+  text-align:left;
+}
+
+.team-image {
+  width: 350px;
+  height: 370px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin: 0 auto;
+  transition: transform 0.3s ease;
+  box-shadow: -4px 0 6px -4px rgba(0, 0, 0, 0.1), 4px 0 6px -4px rgba(0, 0, 0, 0.1);
+}
+
+.name-role{
+  padding: 0px 10px;
+}
+
+.team-name {
+  margin-top: 15px;
+  font-size: 23px;
+  font-weight: 600;
+}
+
+.highlight {
+  color: orange;
+}
+
+.team-role {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+@media screen and (max-width: 1024px) {
+  .getintouch {
+    padding: 30px 20px;
+    height: auto;
+  }
+
+  .btn {
+    position: static;
+    margin-top: 20px;
+  }
+
+  .values-section {
+    grid-template-columns: 1fr;
+  }
+
+  .team-image {
+    width: 100%;
+    height: auto;
+  }
+
+  .heading {
+    padding: 40px 20px;
+  }
+
+  .about2 {
+    padding: 0 20px;
+  }
+
+  .getintouch {
+    height: auto;
+    padding: 30px 25px;
+    border-radius: 15px;
+  }
+
+  .getintouch h1 {
+    font-size: 30px;
+  }
+
+  .getintouch p {
+    font-size: 16px;
+  }
+
+  .btn {
+    position: static;
+    margin-top: 20px;
+    width: fit-content;
+  }
+
+  .quote {
+  position: absolute;
+  top: -30px;
+  right: 40px;
+  height: 50px;
+  width: 50px;
+  background-color: rgb(236, 144, 4);
+  border-radius: 50%;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+
+.quote-svg {
+  margin: 0 auto;
+  width: 18px;
+  height: auto;
+}
+}
+
+@media screen and (max-width: 768px) {
+  .heading h1 {
+    font-size: 28px;
+  }
+
+  .getintouch h1 {
+    font-size: 28px;
+  }
+
+  .info h1,
+  .team-heading {
+    font-size: 28px;
+  }
+
+  .block {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .team-name {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .team-role {
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .team-container {
+    padding: 60px 0px;
+  }
+
+  .quote {
+  position: absolute;
+  top: -20px;
+  right: 50px;
+  height: 40px;
+  width: 40px;
+  background-color: rgb(236, 144, 4);
+  border-radius: 50%;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+
+.quote-svg {
+  margin: 0 auto;
+  width: 14px;
+  height: auto;
+}
+
+  .team-member {
+    padding: 20px;
+  }
+
+  .getintouch {
+    padding: 25px 20px;
+    border-radius: 10px;
+    text-align: center;
+  }
+
+  .getintouch h1 {
+    font-size: 24px;
+  }
+
+  .getintouch p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .btn {
+    margin: 20px auto 0 auto;
+    display: inline-block;
+    font-size: 16px;
+    height: 42px;
+    width: 110px;
+  }
+}

@@ -1,0 +1,108 @@
+.serve{
+    margin-top: 10px;
+    padding-top: 4rem;
+}
+
+.services-section {
+  background-color: #f0fbff;
+  text-align: center;
+  padding: 10rem 1rem;
+}
+
+.dotted-line {
+  height: 20px;
+}
+
+.services-heading {
+  font-size: 2.3rem;
+  font-weight: 800;
+  color: rgb(56, 62, 86);
+  margin-bottom: 3rem;
+}
+
+.image-wrapper {
+  height: 100%;
+  overflow: hidden;
+  transition: height 0.5s ease;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.service-card:hover{
+   transform: translateY(-8px);
+}
+
+.image-wrapper.cropped {
+  height: 90%; 
+}
+
+.services-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  overflow: hidden;
+  transition: max-height 2s ease, opacity 2s ease;
+}
+
+.services-cards.collapse {
+  max-height: 650px; 
+  opacity: 1;
+}
+
+.services-cards.expand {
+  max-height: 3000px; 
+  opacity: 1;
+}
+
+.service-card {
+  width: 320px;
+  height: 300px;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  background: #f0fbff;
+}
+
+.service-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+   filter: brightness(65%);
+}
+
+.service-card h2 {
+  position:absolute;
+  text-align: left;
+  top: 1rem;
+  left: 1rem;
+  color: #fff;
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+
+.button-wrapper {
+  margin-top: 40px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.toggle-btn {
+  padding: 15px 48px;
+  background-color: #001235;
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.toggle-btn:hover {
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
